@@ -31,9 +31,6 @@ seguridad final, no el único sitio donde deben pasar.
 
 ## Notas propias de Claude Code
 
-- El comando `/nueva-prueba` (skill en `.claude/skills/nueva-prueba/`) sigue
-  la misma receta de forma más guiada; úsalo si el usuario pide "añade una
-  prueba sobre X" en vez de repetir la receta a mano.
 - Antes de escribir un generador a mano, mira si alguna fábrica sirve: es el
   camino por defecto y garantiza los invariantes por construcción.
 - Nunca reasignes un id de prueba ya usado ni retires una prueba: el progreso
